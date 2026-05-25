@@ -1,0 +1,40 @@
+Portal manajemen aset terpadu untuk departemen Akuntansi BFashion. Aplikasi ini dirancang untuk menyederhanakan alur kerja operasional, mulai dari transfer aset, pemeliharaan (service), hingga penghapusan aset (disposal).
+
+Modul Utama
+Asset Distribution: Pantauan distribusi aset secara real-time.
+
+Transfer Assets: Alur perpindahan aset antar lokasi yang terstandarisasi.
+
+Service Assets: Manajemen perawatan dan perbaikan aset.
+
+Transfer JRF: Sistem Job Request Form yang terintegrasi.
+
+Disposal Management: Prosedur penghapusan aset yang terdokumentasi.
+
+Integrated Notifications: Sistem notifikasi real-time untuk status dokumen dan approval.
+
+Panduan Instalasi (Android)
+Untuk menginstal aplikasi ini, ikuti langkah-langkah berikut:
+
+Download APK:
+
+Buka menu Releases di sebelah kanan halaman ini.
+
+Pilih versi terbaru dan unduh file bfashion_portalv1.apk pada bagian Assets.
+
+Izinkan Instalasi:
+
+Jika muncul peringatan "Install from unknown sources" (Instal dari sumber tidak dikenal) saat membuka file APK, pilih Settings dan aktifkan opsi "Allow from this source".
+
+Instal:
+
+Klik Install dan tunggu hingga proses selesai.
+
+Login:
+
+Gunakan akun yang telah terdaftar untuk masuk ke portal.
+
+Dukungan
+Jika Anda mengalami kendala saat instalasi atau penggunaan, silakan hubungi tim IT atau pengembang aplikasi.
+
+Dibuat untuk keperluan internal departemen Akuntansi BFashion.
